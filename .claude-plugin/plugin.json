@@ -1,0 +1,9 @@
+{
+  "name": "tool-build-accountability",
+  "description": "A lightweight skill that helps AI coding agents deliver tools with first-principles reasoning, small verified slices, adversarial self-review, and honest final reporting.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Aone Zhang"
+  },
+  "license": "MIT"
+}

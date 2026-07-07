@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tool Build Accountability"
+  short_description: "Disciplined tool delivery with verification"
+  default_prompt: "Use $tool-build-accountability to build this tool in small verified slices and report the final evidence."
